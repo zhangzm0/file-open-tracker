@@ -15,7 +15,10 @@ Windows 上的文件打开记录小工具。装上就不用管——打开过的
 
 ## 界面
 
-[![主界面](https://cdn.jsdelivr.net/gh/zhangzm0/file-open-tracker@master/ui0.png)](https://cdn.jsdelivr.net/gh/zhangzm0/file-open-tracker@master/ui0.png)
+![主界面](https://cdn.jsdelivr.net/gh/zhangzm0/file-open-tracker@master/ui0.png)
+
+> 图片走的是 GitHub 自己的图片代理（camo），如果网络到不了这个域名，图就是空的。这不影响使用。
+> 主界面：左边是「打开记录 / 设置」两页，上面一行是搜索框、排序按钮、导出按钮；中间是文件列表（图标 / 文件名 / 完整路径 / 次数 / 时间）；右边是选中文件的预览（缩略图、首次打开时间、大小、修改时间、路径）。
 
 [![设置](https://cdn.jsdelivr.net/gh/zhangzm0/file-open-tracker@master/ui1.png)](https://cdn.jsdelivr.net/gh/zhangzm0/file-open-tracker@master/ui1.png)
 
