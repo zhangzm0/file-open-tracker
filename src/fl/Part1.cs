@@ -258,7 +258,7 @@ namespace FileOpenTracker
 
             TextRenderer.DrawText(g, "文件打开记录", Theme.FontTitle, new Rectangle(18, 22, Width - 24, 24),
                 Theme.Text, TextFormatFlags.Left | TextFormatFlags.VerticalCenter);
-            TextRenderer.DrawText(g, "教学一体机 · 访问留痕", Theme.FontSmall, new Rectangle(18, 48, Width - 24, 18),
+            TextRenderer.DrawText(g, "文件访问 · 本机记录", Theme.FontSmall, new Rectangle(18, 48, Width - 24, 18),
                 Theme.TextDim, TextFormatFlags.Left | TextFormatFlags.VerticalCenter);
 
             for (int i = 0; i < texts.Length; i++)
