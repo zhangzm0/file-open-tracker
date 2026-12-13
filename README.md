@@ -15,9 +15,9 @@ Windows 上的文件打开记录小工具。装上就不用管——打开过的
 
 ## 界面
 
-![主界面](ui0.png)
+![主界面](https://cdn.jsdelivr.net/gh/zhangzm0/file-open-tracker@master/ui0.png)
 
-![设置](ui1.png)
+![设置](https://cdn.jsdelivr.net/gh/zhangzm0/file-open-tracker@master/ui1.png)
 
 ## 排序
 
