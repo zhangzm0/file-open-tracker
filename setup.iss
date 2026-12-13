@@ -1,5 +1,5 @@
 #define MyAppName "文件打开记录"
-#define MyAppVersion "1.0.0"
+#define MyAppVersion "1.0.1"
 #define MyAppExe "文件打开记录.exe"
 
 [Setup]
@@ -7,7 +7,7 @@ AppId={{6F1C2A54-33B7-4D2E-9A11-5C8E7D0F2B31}
 AppName={#MyAppName}
 AppVersion={#MyAppVersion}
 AppVerName={#MyAppName} {#MyAppVersion}
-AppPublisher=校园一体机工具
+AppPublisher=zhangzm0
 DefaultDirName={sd}\工具\{#MyAppName}
 DefaultGroupName={#MyAppName}
 DisableProgramGroupPage=yes
