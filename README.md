@@ -11,12 +11,9 @@ Windows 上的文件打开记录小工具。装上就不用管——打开过的
 
 ## 下载
 
-[Releases](https://github.com/zhangzm0/file-open-tracker/releases) 里两个文件，挑一个用：
+[Releases](https://github.com/zhangzm0/file-open-tracker/releases) 里的安装包，双击装完就能用。**不需要管理员权限**，装在自己的用户目录下；装完自动开机自启，托盘图标点一下打开界面。
 
-- `FileOpenTracker_Setup_v1.0.1.exe` — 安装版，装完自动开机自启，托盘图标点一下就能打开
-- `FileOpenTracker_Portable_v1.0.1.exe` — 绿色版，改名随便放，双击就跑，不用安装
-
-两个版本记录的东西完全一样，配置都写在 `%LOCALAPPDATA%\FileOpenTracker`，记录落在「打开记录」目录。
+程序本身就是一个单文件 exe，安装程序只负责放文件、建快捷方式、写自启项。
 
 ## 界面
 
